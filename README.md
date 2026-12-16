@@ -27,4 +27,4 @@ I am a cyber security engineer in Islamabad, Pakistan, with a BS in Cyber Securi
 
 ## Contact
 
-[Portfolio](https://aahsan-a.github.io) | LinkedIn: add link here | Email: add address here
+[Portfolio](https://aahsan-a.github.io) | LinkedIn: www.linkedin.com/in/ahsan-ahmed-ahs | Email: ahsanahmed200208@gmail.com
