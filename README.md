@@ -6,12 +6,10 @@
   <img src="terminal.svg" alt="I am a cyber security engineer in Islamabad, Pakistan, with a BS in Cyber Security from Air University. My day to day work covers network threat detection, data loss prevention, endpoint security, and email security operations in a financial services environment, along with support for GRC audit reporting. Outside work I play CTFs: web, crypto, forensics, and reverse engineering." width="760">
 </p>
 
-## Projects
-
-**[heimdall](https://github.com/AAhsan-A/heimdall)** is a real-time network threat monitoring pipeline. A Kafka producer captures traffic from a network interface, a Flask service consumes it and exposes an API, and Prometheus and Grafana chart threat and non-threat counts.
+## Focus
 
 <p align="center">
-  <img src="heimdall-flow.svg" alt="Heimdall pipeline: network interface, Kafka producer, Flask consumer and API, Prometheus, Grafana" width="100%">
+  <img src="radar.svg" alt="Focus areas: network threat detection, data loss prevention, endpoint security, email security operations, GRC audit reporting support, and CTFs" width="760">
 </p>
 
 ## Tools
